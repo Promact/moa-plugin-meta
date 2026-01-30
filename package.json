@@ -1,7 +1,7 @@
 {
   "name": "@promactinfo/moa-plugin-meta",
   "description": "MoA plugin for Meta",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Chintan Shah",
   "bin": {
     "meta": "./bin/run.js"
@@ -11,7 +11,7 @@
     "@oclif/core": "^4",
     "@oclif/plugin-help": "^6",
     "@oclif/plugin-plugins": "^5",
-    "moa-cli-core": "file:../moa-cli-core",
+    "@promactinfo/moa-cli": "file:../moa-cli-core",
     "@inquirer/prompts": "^8.2.0"
   },
   "devDependencies": {
