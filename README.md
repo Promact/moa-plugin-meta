@@ -1,12 +1,12 @@
-moa-plugin-meta
+@promactinfo/moa-plugin-meta
 =================
 
 MoA plugin for Meta
 
 
 [![oclif](https://img.shields.io/badge/cli-oclif-brightgreen.svg)](https://oclif.io)
-[![Version](https://img.shields.io/npm/v/moa-plugin-meta.svg)](https://npmjs.org/package/moa-plugin-meta)
-[![Downloads/week](https://img.shields.io/npm/dw/moa-plugin-meta.svg)](https://npmjs.org/package/moa-plugin-meta)
+[![Version](https://img.shields.io/npm/v/@promactinfo/moa-plugin-meta.svg)](https://npmjs.org/package/@promactinfo/moa-plugin-meta)
+[![Downloads/week](https://img.shields.io/npm/dw/@promactinfo/moa-plugin-meta.svg)](https://npmjs.org/package/@promactinfo/moa-plugin-meta)
 
 
 <!-- toc -->
@@ -16,11 +16,11 @@ MoA plugin for Meta
 # Usage
 <!-- usage -->
 ```sh-session
-$ npm install -g moa-plugin-meta
+$ npm install -g @promactinfo/moa-plugin-meta
 $ meta COMMAND
 running command...
 $ meta (--version)
-moa-plugin-meta/0.0.0 win32-x64 node-v22.21.1
+@promactinfo/moa-plugin-meta/0.1.0 win32-x64 node-v22.21.1
 $ meta --help [COMMAND]
 USAGE
   $ meta COMMAND
@@ -32,6 +32,8 @@ USAGE
 * [`meta hello PERSON`](#meta-hello-person)
 * [`meta hello world`](#meta-hello-world)
 * [`meta help [COMMAND]`](#meta-help-command)
+* [`meta meta auth`](#meta-meta-auth)
+* [`meta meta list ENTITY`](#meta-meta-list-entity)
 * [`meta plugins`](#meta-plugins)
 * [`meta plugins add PLUGIN`](#meta-plugins-add-plugin)
 * [`meta plugins:inspect PLUGIN...`](#meta-pluginsinspect-plugin)
@@ -65,7 +67,7 @@ EXAMPLES
   hello friend from oclif! (./src/commands/hello/index.ts)
 ```
 
-_See code: [src/commands/hello/index.ts](https://github.com/Promact/moa-plugin-meta/blob/v0.0.0/src/commands/hello/index.ts)_
+_See code: [src/commands/hello/index.ts](https://github.com/Promact/moa-plugin-meta/blob/v0.1.0/src/commands/hello/index.ts)_
 
 ## `meta hello world`
 
@@ -83,7 +85,7 @@ EXAMPLES
   hello world! (./src/commands/hello/world.ts)
 ```
 
-_See code: [src/commands/hello/world.ts](https://github.com/Promact/moa-plugin-meta/blob/v0.0.0/src/commands/hello/world.ts)_
+_See code: [src/commands/hello/world.ts](https://github.com/Promact/moa-plugin-meta/blob/v0.1.0/src/commands/hello/world.ts)_
 
 ## `meta help [COMMAND]`
 
@@ -104,6 +106,49 @@ DESCRIPTION
 ```
 
 _See code: [@oclif/plugin-help](https://github.com/oclif/plugin-help/blob/v6.2.37/src/commands/help.ts)_
+
+## `meta meta auth`
+
+Authenticate with Meta (Facebook/Instagram)
+
+```
+USAGE
+  $ meta meta auth
+
+DESCRIPTION
+  Authenticate with Meta (Facebook/Instagram)
+
+EXAMPLES
+  $ meta meta auth
+```
+
+_See code: [src/commands/meta/auth.ts](https://github.com/Promact/moa-plugin-meta/blob/v0.1.0/src/commands/meta/auth.ts)_
+
+## `meta meta list ENTITY`
+
+List Meta entities (campaigns, adsets, ads)
+
+```
+USAGE
+  $ meta meta list ENTITY [-a <value>] [-l <value>]
+
+ARGUMENTS
+  ENTITY  Entity type to list (campaigns, adsets, ads)
+
+FLAGS
+  -a, --account-id=<value>  Ad Account ID (e.g., act_12345678)
+  -l, --limit=<value>       [default: 25] Number of results to return
+
+DESCRIPTION
+  List Meta entities (campaigns, adsets, ads)
+
+EXAMPLES
+  $ meta meta list campaigns
+
+  $ meta meta list adsets --account-id=act_12345678
+```
+
+_See code: [src/commands/meta/list.ts](https://github.com/Promact/moa-plugin-meta/blob/v0.1.0/src/commands/meta/list.ts)_
 
 ## `meta plugins`
 

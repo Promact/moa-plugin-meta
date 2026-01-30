@@ -1,7 +1,7 @@
 {
-  "name": "moa-plugin-meta",
+  "name": "@promactinfo/moa-plugin-meta",
   "description": "MoA plugin for Meta",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "author": "Chintan Shah",
   "bin": {
     "meta": "./bin/run.js"
