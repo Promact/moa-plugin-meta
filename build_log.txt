@@ -1,0 +1,6 @@
+
+> moa-plugin-meta@0.0.0 build E:\Github\Promact\moa\moa-plugin-meta
+> shx rm -rf dist && tsc -b
+
+src/lib/adapters/meta-adapter.ts(2,73): error TS2307: Cannot find module 'moa-cli-core' or its corresponding type declarations.
+ΓÇëELIFECYCLEΓÇë Command failed with exit code 1.
